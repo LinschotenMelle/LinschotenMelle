@@ -1,39 +1,55 @@
 <img src="./banner.svg" alt="Melle Linschoten, app developer uit Hapert. Overdag HyCare, daarnaast ProtoForge." width="100%">
 
-## Hoi, ik ben Melle
+<p align="center">
+<a href="https://linschotenmelle.github.io/cv/"><b>Bekijk de volledige cv-site</b></a> &nbsp;|&nbsp;
+<a href="https://protoforge.nl">ProtoForge</a> &nbsp;|&nbsp;
+<a href="https://www.linkedin.com/in/melle-linschoten-947547215/">LinkedIn</a> &nbsp;|&nbsp;
+melle@protoforge.nl
+</p>
 
-App developer uit Hapert. Overdag bouw ik bij The Schippers Group aan de HyCare-app, daarnaast run ik mijn eigen softwarestudio [ProtoForge](https://protoforge.nl).
+<img src="./cv.svg" alt="Cv van Melle Linschoten: HyCare in cijfers over 2026, projecten van ProtoForge, werken met AI, en loopbaan, opleiding en vaardigheden. De tekstversie staat hieronder." width="100%">
 
-**[Bekijk mijn cv-site](https://linschotenmelle.github.io/cv/)** &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/melle-linschoten-947547215/) &nbsp;|&nbsp; melle@protoforge.nl
+<details>
+<summary>Tekstversie van dit cv</summary>
 
-## 💚 Bij HyCare
+### Bij HyCare
 
-App Developer bij MS Schippers sinds februari 2023. Ik bouw aan backend, app en dashboard.
+App Developer bij MS Schippers (The Schippers Group) in Hapert sinds februari 2023. Ik bouw aan backend, app en dashboard.
 
-| Mijn 2026 | |
-|---|---:|
-| Commits | 1.809 |
-| Pull requests gemerged | 562 |
-| Reviews voor collega's | 412 |
-| Werkdagen op rij gecommit | 33 |
+Mijn 2026: 1.809 commits (backend 1.012, app 482, dashboard 311), 562 pull requests gemerged, 412 reviews voor collega's, +167.168 regels code geschreven en 94.690 opgeruimd, en 33 werkdagen op rij gecommit.
 
 Waar ik trots op ben: het nieuwe HyCare-dashboard (van eerste opzet tot live), een vertaaltool met POEditor en een ROI-calculator voor MS AutoHoofClean.
 
-## 🧡 Met ProtoForge
+### ProtoForge
 
-Maatwerk apps en websites, van idee tot live product.
+Mijn eigen softwarestudio voor maatwerk apps en websites, van idee tot live product.
 
 - **BoosterRadar**: eigen SaaS die Pokémon TCG-prijzen vergelijkt bij 67 winkels
 - **Camping De Bongerd**: website voor een familiecamping in Tsjechië
 - **IgorFotografie**: website voor een fotograaf, bijna live
 - **Pokémon GO Eindhoven**: community-hub voor meer dan 1.300 trainers
 
-## 💙 En overal AI
+### En overal AI
 
 - 82 commits samen met Claude
 - Een eigen AI-reviewagent, goed voor 76 reviews op GitHub
 - Claude Wrapped, mijn eigen tool, gebouwd met Claude
 
-## Waar ik mee werk
+### Loopbaan
 
-Flutter, Java, PHP, SQL, Webflow en Google Apps Script.
+| Periode | Functie |
+|---|---|
+| feb 2023 – nu | App Developer, MS Schippers |
+| lopend | Oprichter, ProtoForge |
+| sep 2022 – jan 2023 | Stagiair, MS Schippers |
+| jan 2021 – dec 2022 | Eigenaar, InspireWeb |
+| feb 2021 – sep 2022 | Websiteontwikkelaar, TwoBrands B.V. |
+| sep 2020 – feb 2021 | Stagiair webdevelopment, TwoBrands B.V. |
+
+Opleiding: Associate degree Informatica aan Avans Hogeschool (2023 – 2024) en Applicatie- en Mediaontwikkeling aan Summa (2019 – 2023).
+
+Vaardigheden: Flutter, Java, PHP, SQL, Webflow, Google Apps Script, Google Analytics en webontwikkeling.
+
+Talen: Nederlands (moedertaal), Engels (professioneel) en Duits.
+
+</details>
