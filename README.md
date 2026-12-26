@@ -1,7 +1,7 @@
 <img src="./banner.svg" alt="Melle Linschoten, app developer uit Hapert. Overdag HyCare, daarnaast ProtoForge." width="100%">
 
 <p align="center">
-<a href="https://linschotenmelle.github.io/cv/"><b>Bekijk de volledige cv-site</b></a> &nbsp;|&nbsp;
+<a href="https://mellelinschoten.nl/"><b>mellelinschoten.nl</b></a> &nbsp;|&nbsp;
 <a href="https://protoforge.nl">ProtoForge</a> &nbsp;|&nbsp;
 <a href="https://www.linkedin.com/in/melle-linschoten-947547215/">LinkedIn</a> &nbsp;|&nbsp;
 melle@protoforge.nl
