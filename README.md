@@ -10,7 +10,7 @@ melle@protoforge.nl
 <img src="./cv.svg" alt="Cv van Melle Linschoten: HyCare in cijfers over 2026, projecten van ProtoForge, werken met AI, en loopbaan, opleiding en vaardigheden. De tekstversie staat hieronder." width="100%">
 
 <details>
-<summary>Tekstversie van dit cv</summary>
+<summary>Tekstversie van het cv van Melle Linschoten</summary>
 
 ### Bij HyCare
 
